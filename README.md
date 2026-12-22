@@ -62,3 +62,4 @@ Set the voice count deliberately on your first patch and save it as a template, 
 Gforce Oberheim Obx is a product of Gforce Software. Oberheim and OB-X are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:87780d36f8 -->
+
